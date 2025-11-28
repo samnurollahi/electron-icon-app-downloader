@@ -3,9 +3,14 @@
   "version": "1.0.0",
   "description": "",
   "main": "app.js",
-  "scripts": {},
+  "scripts": {
+    "start": "electron ."
+  },
   "keywords": [],
   "author": "sam",
   "license": "MIT",
-  "type": "commonjs"
+  "type": "commonjs",
+  "dependencies": {
+    "electron": "^39.2.4"
+  }
 }
